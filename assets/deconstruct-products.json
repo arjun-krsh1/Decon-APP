@@ -1,0 +1,678 @@
+[
+  {
+    "id": "10667195269401",
+    "handle": "salicylic-acid-gel-sunscreen",
+    "name": "Salicylic Acid Gel Sunscreen",
+    "productType": "sunscreen",
+    "category": "Sunscreen",
+    "tags": [
+      "ALL"
+    ],
+    "price": "449",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/lifestyle_salicy_ic_sunscreen.webp?width=300&height=300&crop=center",
+    "isSunscreen": true,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/salicylic-acid-gel-sunscreen"
+  },
+  {
+    "id": "10007479648537",
+    "handle": "salicylic-acid-face-wash",
+    "name": "Salicylic Acid Oil Control Face Wash | 2% Salicylic acid + 1.5% Niacinamide",
+    "productType": "Face Wash",
+    "category": "Face Wash",
+    "tags": [
+      "ALL",
+      "Control sebum production",
+      "Deep exfoliation",
+      "Niacinamide",
+      "Oil control",
+      "Pores",
+      "Salicylic acid",
+      "Unclog pores",
+      "Whiteheads & Blackheads"
+    ],
+    "price": "299",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-22.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/salicylic-acid-face-wash"
+  },
+  {
+    "id": "10618921648409",
+    "handle": "2-in-1-formula-moisturizer-with-spf-50-pa",
+    "name": "2 in 1 Moisturizer & Sunscreen | SPF 50 PA++++",
+    "productType": "Moisturizer",
+    "category": "Moisturiser",
+    "tags": [
+      "ALL"
+    ],
+    "price": "349",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/hf_20260519_113221_0c4eb6f3-dd85-4778-961d-ce378cbac18b.png?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/2-in-1-formula-moisturizer-with-spf-50-pa"
+  },
+  {
+    "id": "8133076910361",
+    "handle": "pore-control-serum",
+    "name": "Oil Control Serum with 3% Niacinamide & 2% Salicylic Acid With Liposomal Technology",
+    "productType": "Face Serum",
+    "category": "Serums",
+    "tags": [
+      "ALL"
+    ],
+    "price": "799",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/nicenamide_serum.png?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/pore-control-serum"
+  },
+  {
+    "id": "10621686317337",
+    "handle": "exfoliating-aha-bha-pha-serum-with-liposomal-technology",
+    "name": "Exfoliating AHA BHA PHA Serum with Liposomal Technology",
+    "productType": "Face Serum",
+    "category": "Serums",
+    "tags": [
+      "ALL"
+    ],
+    "price": "799",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/AHA_BHA_PHA.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/exfoliating-aha-bha-pha-serum-with-liposomal-technology"
+  },
+  {
+    "id": "10621652992281",
+    "handle": "15-vitamin-c-serum-with-liposomal-technology",
+    "name": "Deconstruct Bright + Glow 15% Vitamin C Serum with Liposomal Technology",
+    "productType": "Face Serum",
+    "category": "Serums",
+    "tags": [
+      "ALL"
+    ],
+    "price": "799",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/VITAMIN_C_SERUM.png?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/15-vitamin-c-serum-with-liposomal-technology"
+  },
+  {
+    "id": "8133077336345",
+    "handle": "vitamin-c-and-ferulic-acid-serum",
+    "name": "10% Vitamin C Serum for Glowing Skin with Liposomal Technology | Clinically Tested",
+    "productType": "Face Serum",
+    "category": "Serums",
+    "tags": [
+      "ALL",
+      "Antioxidant protection",
+      "Dark spots",
+      "Dull / Dry skin",
+      "Even skin tone",
+      "Ferulic acid",
+      "Tanning",
+      "UV protection",
+      "Vitamin C"
+    ],
+    "price": "799",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/hf_20260521_125233_15d00bb8-2a8e-47e1-99be-9912ae069a20_1.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/vitamin-c-and-ferulic-acid-serum"
+  },
+  {
+    "id": "10224637772057",
+    "handle": "sunscreen-spray-spf-50",
+    "name": "Sunscreen Spray SPF 50",
+    "productType": "sunscreen",
+    "category": "Sunscreen",
+    "tags": [
+      "ALL",
+      "Prevent tanning"
+    ],
+    "price": "399",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-26.webp?width=300&height=300&crop=center",
+    "isSunscreen": true,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/sunscreen-spray-spf-50"
+  },
+  {
+    "id": "10264137728281",
+    "handle": "exfoliating-glycolic-acid-toner",
+    "name": "Exfoliating 7% Glycolic Acid Toner",
+    "productType": "toner",
+    "category": "Toner",
+    "tags": [
+      "ALL",
+      "toner"
+    ],
+    "price": "449",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-33.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": true,
+    "bestsellerRank": 1,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/exfoliating-glycolic-acid-toner"
+  },
+  {
+    "id": "10234948878617",
+    "handle": "oat-ceramide-gel-sunscreen",
+    "name": "Oats & Ceramide Gel Sunscreen SPF 50 PA++++ for Sensitive Skin | In-Vivo Tested",
+    "productType": "sunscreen",
+    "category": "Sunscreen",
+    "tags": [
+      "ALL",
+      "Barrier repair",
+      "Ceramide",
+      "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+      "Ectoin",
+      "Ethylhexyl Triazone",
+      "Octyl Salicylate",
+      "Prevent tanning",
+      "Skin soothing",
+      "sun protection",
+      "sunscreen"
+    ],
+    "price": "449",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/Sunscreen_2.png?width=300&height=300&crop=center",
+    "isSunscreen": true,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/oat-ceramide-gel-sunscreen"
+  },
+  {
+    "id": "10234886226201",
+    "handle": "vitamin-c-gel-sunscreen",
+    "name": "5% Vitamin C Gel Sunscreen for Oily Skin - SPF 50 PA++++ | In-Vivo Tested",
+    "productType": "sunscreen",
+    "category": "Sunscreen",
+    "tags": [
+      "ALL",
+      "Brighten skin",
+      "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+      "Ethylhexyl Triazone",
+      "Fade dark spots",
+      "Octyl Salicylate",
+      "Prevent tanning",
+      "Vitamin C"
+    ],
+    "price": "449",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/vitamin_c_gel_sunscreen_50g.webp?width=300&height=300&crop=center",
+    "isSunscreen": true,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/vitamin-c-gel-sunscreen"
+  },
+  {
+    "id": "10218932568345",
+    "handle": "acne-pimple-patch",
+    "name": "Hydrocolloid Acne Pimple Patch with 2% Salicylic Acid & 0.2% Tea Tree Oil | 36 Patches, 3 Sizes",
+    "productType": "Pimple Patch",
+    "category": "Treatment",
+    "tags": [
+      "acne pimple patch",
+      "ALL",
+      "pimple patch",
+      "pimple patch for acne"
+    ],
+    "price": "299",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/APP_listing.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": true,
+    "bestsellerRank": 0,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/acne-pimple-patch"
+  },
+  {
+    "id": "8280884805913",
+    "handle": "retinol-cream",
+    "name": "Retinol night cream - 0.1% Retinol + 1% Beta-Glucan Complex",
+    "productType": "Moisturizer",
+    "category": "Moisturiser",
+    "tags": [
+      "ALL"
+    ],
+    "price": "499",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-20.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/retinol-cream"
+  },
+  {
+    "id": "8133079400729",
+    "handle": "anti-dandruff-scalp-serum",
+    "name": "Anti Dandruff Serum for Scalp - 0.5% Piroctone Olamine + 2% Salicylic acid + 1% Prebiotic",
+    "productType": "Scalp Serum",
+    "category": "Hair Care",
+    "tags": [
+      "ALL"
+    ],
+    "price": "599",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-1.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/anti-dandruff-scalp-serum"
+  },
+  {
+    "id": "8133079040281",
+    "handle": "aha-salicylic-acid-body-wash",
+    "name": "Salicylic Acid Body Wash - 1% salicylic acid + 2% glycolic acid | Fights body acne",
+    "productType": "Body Wash",
+    "category": "Body Care",
+    "tags": [
+      "ALL"
+    ],
+    "price": "349",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-21.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": true,
+    "bestsellerRank": 2,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/aha-salicylic-acid-body-wash"
+  },
+  {
+    "id": "9874684248345",
+    "handle": "invisible-water-sunscreen-spf-50-with-encapsulated-uv-filter-technology",
+    "name": "Invisible Cooling Sunscreen SPF 50 PA++++ | In-Vivo Tested",
+    "productType": "sunscreen",
+    "category": "Sunscreen",
+    "tags": [
+      "ALL",
+      "Prevent tanning"
+    ],
+    "price": "499",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/Untitled-1Invisible_SS_02.webp?width=300&height=300&crop=center",
+    "isSunscreen": true,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/invisible-water-sunscreen-spf-50-with-encapsulated-uv-filter-technology"
+  },
+  {
+    "id": "8133077958937",
+    "handle": "hyaluronic-acid-hydrating-face-wash",
+    "name": "Hyaluronic Acid Hydrating Face Wash - 0.5% Amino Acids + 0.1% Hyaluronic acid",
+    "productType": "Face Wash",
+    "category": "Face Wash",
+    "tags": [
+      "ALL",
+      "clean",
+      "cleanser",
+      "dry skin face wash",
+      "face cleanser",
+      "face wash for men"
+    ],
+    "price": "299",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-10.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/hyaluronic-acid-hydrating-face-wash"
+  },
+  {
+    "id": "10206753620249",
+    "handle": "acne-control-moisturizer",
+    "name": "Acne Control Moisturizer with Ectoin & Ceramides",
+    "productType": "Moisturizer",
+    "category": "Moisturiser",
+    "tags": [
+      "ALL",
+      "New Launch"
+    ],
+    "price": "399",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/FIRST_IMAGE_TEMPAcne_Control_Moisturizer_02.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": true,
+    "shopifyUrl": "https://thedeconstruct.in/products/acne-control-moisturizer"
+  },
+  {
+    "id": "8133076844825",
+    "handle": "oil-free-hydrating-face-serum",
+    "name": "2% Hyaluronic Acid Serum with 1% Niacinamide | Oil Free Hydrating Face serum",
+    "productType": "Face Serum",
+    "category": "Serums",
+    "tags": [
+      "ALL",
+      "Anti-aging",
+      "Dull / Dry skin",
+      "Hyaluronic acid",
+      "Hydrating",
+      "Niacinamide",
+      "Wrinkles and fine lines"
+    ],
+    "price": "699",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-11.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/oil-free-hydrating-face-serum"
+  },
+  {
+    "id": "10013100867865",
+    "handle": "vitamin-c-brightening-face-wash",
+    "name": "Vitamin C Face Wash | Brightens Dull Skin & Reduce dark spots",
+    "productType": "Face Wash",
+    "category": "Face Wash",
+    "tags": [
+      "ALL",
+      "cleanser",
+      "Control sebum production",
+      "Deep exfoliation",
+      "Niacinamide",
+      "Oil control",
+      "Pores",
+      "Salicylic acid",
+      "Unclog pores",
+      "Whiteheads & Blackheads"
+    ],
+    "price": "299",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-2.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/vitamin-c-brightening-face-wash"
+  },
+  {
+    "id": "9957764759833",
+    "handle": "fluid-brightening-sunscreen-with-spf50",
+    "name": "Fluid Brightening Sunscreen SPF 50 PA++++ | 5% Niacinamide | In Vivo Tested | All Skin Types",
+    "productType": "sunscreen",
+    "category": "Sunscreen",
+    "tags": [
+      "ALL",
+      "best",
+      "Brighten skin",
+      "Prevent tanning"
+    ],
+    "price": "399",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-6.webp?width=300&height=300&crop=center",
+    "isSunscreen": true,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/fluid-brightening-sunscreen-with-spf50"
+  },
+  {
+    "id": "9943727931673",
+    "handle": "gel-sunscreen-for-oily-skin-spf-55-and-pa-water-resistant-sunscreen-copy",
+    "name": "Gel Sunscreen for Oily Skin - SPF 50 PA++++(80 gm) | In-Vivo Tested",
+    "productType": "sunscreen",
+    "category": "Sunscreen",
+    "tags": [
+      "ALL",
+      "Benzophenone-3",
+      "Butyl Methoxydibenzoylmethane / Avobenzone",
+      "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+      "Ethylhexyl Triazone",
+      "Octinoxate/ Ethylhexyl",
+      "Octyl Salicylate",
+      "Prevent tanning",
+      "Tanning",
+      "UV protection"
+    ],
+    "price": "559",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/gel_sunscreen_80gm.webp?width=300&height=300&crop=center",
+    "isSunscreen": true,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/gel-sunscreen-for-oily-skin-spf-55-and-pa-water-resistant-sunscreen-copy"
+  },
+  {
+    "id": "9939504726297",
+    "handle": "hyaluronic-acid-lip-balm-combo-0-2-hyaluronic-acid-1-cupuacu-butter-overnight-lip-balm",
+    "name": "Hyaluronic Acid Lip Balm- 0.2% Hyaluronic Acid + 1% Cupuacu Butter (Pack of 2)",
+    "productType": "Lip balm",
+    "category": "Lip Care",
+    "tags": [
+      "ALL",
+      "spf50 lip balm"
+    ],
+    "price": "398",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/cropped-Copy_of_hyluronic_acid_lip_balm_1.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/hyaluronic-acid-lip-balm-combo-0-2-hyaluronic-acid-1-cupuacu-butter-overnight-lip-balm"
+  },
+  {
+    "id": "9871504900377",
+    "handle": "keratin-treatment-hair-serum-1-keratin-complex-1-argan-oil-2-macadamia-oil",
+    "name": "Keratin Hair Serum with SPF 50",
+    "productType": "Hair Serum",
+    "category": "Hair Care",
+    "tags": [
+      "ALL"
+    ],
+    "price": "499",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-13.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/keratin-treatment-hair-serum-1-keratin-complex-1-argan-oil-2-macadamia-oil"
+  },
+  {
+    "id": "9861280923929",
+    "handle": "detan-sunscreen-body-lotion-4-niacinamide-1-kojic-acid-dipalmitate-spf-50-pa",
+    "name": "Detan Body Sunscreen Lotion - 4% Niacinamide +1% Kojic Acid + SPF 50 PA++++",
+    "productType": "Body Lotion",
+    "category": "Body Care",
+    "tags": [
+      "ALL",
+      "detan sunscreen",
+      "Prevent tanning"
+    ],
+    "price": "499",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-25.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": true,
+    "bestsellerRank": 3,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/detan-sunscreen-body-lotion-4-niacinamide-1-kojic-acid-dipalmitate-spf-50-pa"
+  },
+  {
+    "id": "9511366623513",
+    "handle": "moisture-locking-lip-sleeping-mask-with-collagen-and-peptide",
+    "name": "Collagen & Peptide Lip Sleeping Mask",
+    "productType": "Lip Mask",
+    "category": "Lip Care",
+    "tags": [
+      "ALL"
+    ],
+    "price": "295",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-14.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": true,
+    "bestsellerRank": 4,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/moisture-locking-lip-sleeping-mask-with-collagen-and-peptide"
+  },
+  {
+    "id": "8295992754457",
+    "handle": "hyaluronic-acid-squalane-moisturizer",
+    "name": "Hyaluronic Acid & Squalane Moisturizer - 0.2% Hyaluronic acid 1% Squalane",
+    "productType": "Moisturizer",
+    "category": "Moisturiser",
+    "tags": [
+      "ALL",
+      "Moisturising",
+      "Squalane"
+    ],
+    "price": "389",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-9.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/hyaluronic-acid-squalane-moisturizer"
+  },
+  {
+    "id": "8133077926169",
+    "handle": "oil-free-moisturizer-for-oily-skin",
+    "name": "Oil-Free Moisturizer for Oily Skin - 3% NMF Complex + 0.2% Panthenol",
+    "productType": "Moisturizer",
+    "category": "Moisturiser",
+    "tags": [
+      "ALL"
+    ],
+    "price": "349",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-38.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/oil-free-moisturizer-for-oily-skin"
+  },
+  {
+    "id": "8133078745369",
+    "handle": "gel-sunscreen-for-oily-skin",
+    "name": "Gel Sunscreen for Oily Skin - SPF 50 PA++++(50 gm) | In-Vivo Tested",
+    "productType": "sunscreen",
+    "category": "Sunscreen",
+    "tags": [
+      "ALL",
+      "Benzophenone-3",
+      "Butyl Methoxydibenzoylmethane / Avobenzone",
+      "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+      "Ethylhexyl Triazone",
+      "Octinoxate/ Ethylhexyl",
+      "Octyl Salicylate",
+      "Prevent tanning",
+      "Tanning",
+      "UV protection"
+    ],
+    "price": "349",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/Untitled-1GS_50G.webp?width=300&height=300&crop=center",
+    "isSunscreen": true,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/gel-sunscreen-for-oily-skin"
+  },
+  {
+    "id": "8133078515993",
+    "handle": "skin-soothe-moisturizer",
+    "name": "Skin Soothe Moisturizer - 1% Ceramide + 0.2% Bisabolol",
+    "productType": "Moisturizer",
+    "category": "Moisturiser",
+    "tags": [
+      "ALL",
+      "Amino acids",
+      "Bisabolol",
+      "Ceramides",
+      "Dull / Dry skin",
+      "Lipids",
+      "Moisturising",
+      "Nourishing",
+      "Skin barrier repair",
+      "Soothing"
+    ],
+    "price": "379",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-40.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/skin-soothe-moisturizer"
+  },
+  {
+    "id": "8133078122777",
+    "handle": "brightening-moisturizer-5-niacinamide-1-kojic-acid",
+    "name": "Brightening Moisturizer- 3% Vitamin C + 1% Kojic Acid Dipalmitate",
+    "productType": "Moisturizer",
+    "category": "Moisturiser",
+    "tags": [
+      "ALL"
+    ],
+    "price": "399",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-31.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/brightening-moisturizer-5-niacinamide-1-kojic-acid"
+  },
+  {
+    "id": "8133077434649",
+    "handle": "clearing-serum",
+    "name": "Dark Spot Clearing Serum with Liposomal Technology | 5% Niacinamide & 2% Alpha Arbutin | Clinically Tested",
+    "productType": "Face Serum",
+    "category": "Serums",
+    "tags": [
+      "ALL"
+    ],
+    "price": "699",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/new_image_1.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/clearing-serum"
+  },
+  {
+    "id": "8133077303577",
+    "handle": "retinol-and-peptide-serum",
+    "name": "Retinol & Peptide Serum for Anti-aging - 0.2% Retinol + 1% Peptide",
+    "productType": "Face Serum",
+    "category": "Serums",
+    "tags": [
+      "ALL",
+      "Anti-aging",
+      "Peptide",
+      "Wrinkles and fine lines"
+    ],
+    "price": "799",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/Untitled-1RETINOL_SERUM_30ML_02.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/retinol-and-peptide-serum"
+  },
+  {
+    "id": "8133077172505",
+    "handle": "niacinamide-and-alpha-arbutin-brightening-serum",
+    "name": "Brightening Niacinamide Serum - 10% Niacinamide + 0.3% Alpha Arbutin",
+    "productType": "Face Serum",
+    "category": "Serums",
+    "tags": [
+      "ALL"
+    ],
+    "price": "699",
+    "image": "https://cdn.shopify.com/s/files/1/0712/5621/1737/files/final-resized-imagesArtboard-5.webp?width=300&height=300&crop=center",
+    "isSunscreen": false,
+    "isBestseller": false,
+    "bestsellerRank": 9999,
+    "isNew": false,
+    "shopifyUrl": "https://thedeconstruct.in/products/niacinamide-and-alpha-arbutin-brightening-serum"
+  }
+]
